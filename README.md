@@ -1,52 +1,113 @@
-Hi, I'm Anusruthi,
+ EDA on Retail Sales Data — OIBSIP Task 1
 
-BCA Student | Aspiring IT Professional | Technology Enthusiast
+ Overview
 
-Welcome to my GitHub profile! I'm a Bachelor of Computer Applications (BCA) student passionate about technology, programming and exploring innovative solutions through practical projects.
+This project focuses on Exploratory Data Analysis (EDA) of a Superstore Retail Sales dataset using Python. The analysis explores sales patterns, customer segments, regional performance, product trends and category-wise revenue distribution to identify meaningful business insights.
 
-👩‍💻 About Me
+The project uses Python libraries for data cleaning, statistical analysis and visualisation.
 
-- 🎓 Currently pursuing Bachelor of Computer Applications (BCA).
-- 💻 Interested in software development and emerging technologies.
-- 📊 Exploring Data Analytics and data visualisation.
-- 🔐 Interested in Cybersecurity and ethical hacking.
-- 🤖 Exploring Artificial Intelligence and its applications.
-- 🚀 Continuously learning and developing practical technical skills.
+Objectives
 
-🛠️ Technical Skills
+- Load and explore the retail sales dataset.
+- Examine dataset structure, data types and missing values.
+- Perform descriptive statistical analysis.
+- Analyse monthly and quarterly sales trends.
+- Explore customer segments and regional sales distribution.
+- Identify the top 10 best-selling products.
+- Compare category-wise revenue performance.
+- Examine correlations and regional sales patterns.
+- Develop business insights and recommendations.
 
-Programming: Python
+ Project Structure
 
-Data Analytics: Pandas, Matplotlib, Seaborn
+Retail-Sales-Analysis/
+│
+├── eda_retail_sales.ipynb
+├── eda_timeseries.png
+├── eda_demographics_proxy.png
+├── eda_products_categories.png
+├── eda_heatmaps.png
+└── README.md
 
-Tools: Git, GitHub, Jupyter Notebook
+ Key Analysis & Visualisations
 
-📂 Featured Projects
+1. Sales Trends Analysis
 
-1. Retail Sales Analysis
+- Monthly sales performance.
+- Quarterly sales comparison.
+- Seasonal sales patterns.
 
-- Performed Exploratory Data Analysis (EDA) on retail sales data.
-- Explored sales patterns and product categories.
-- Created data visualisations to identify trends and insights.
-- Technologies: Python, Pandas, Matplotlib, Seaborn.
+2. Customer & Regional Analysis
 
-🎯 Career Objectives
+- Customer segment distribution.
+- Regional sales performance.
+- Revenue comparison across customer segments.
 
-- Strengthen programming and problem-solving skills.
-- Develop practical projects using modern technologies.
-- Gain industry experience through internships.
-- Explore opportunities in Data Analytics, AI and Cybersecurity.
+3. Product & Category Analysis
 
-🌱 Currently Learning
+- Top 10 best-selling products.
+- Category-wise revenue comparison.
+- Product performance insights.
 
-Python | Data Analytics | Artificial Intelligence | Cybersecurity
+4. Correlation Analysis
+
+- Numerical correlation matrix.
+- Region vs Category sales heatmap.
+- Identification of sales patterns.
+
+ Visualisations
+
+The project includes the following visual outputs:
+
+- "eda_timeseries.png" – Monthly and quarterly sales trends.
+- "eda_demographics_proxy.png" – Customer segment and regional analysis.
+- "eda_products_categories.png" – Product and category performance.
+- "eda_heatmaps.png" – Correlation and regional category heatmaps.
+
+Tools & Technologies
+
+Technology| Purpose
+Python| Programming language
+Pandas| Data manipulation
+NumPy| Numerical operations
+Matplotlib| Data visualisation
+Seaborn| Statistical visualisation
+Jupyter Notebook| Analysis environment
+VS Code| Development environment
+
+Dataset Information
+
+- Dataset: Superstore Retail Sales
+- File: train.csv
+- Records: 9,800
+- Period: 2015–2018
+
+The dataset contains retail transaction information, including sales, products, customer segments, regions and shipping details.
+
+ Limitations
+
+- The dataset does not contain explicit age or gender information.
+- Customer segment and region are used to explore customer distribution instead.
+- Exact numerical findings should be interpreted using the executed notebook results.
+
+ Business Recommendations
+
+- Identify high-performing products to improve inventory planning.
+- Analyse seasonal sales patterns to prepare for demand fluctuations.
+- Focus on customer segments with stronger revenue contributions.
+- Investigate regional differences to improve sales strategies.
+- Use product and category insights to support business decisions.
+
+ Project Outcome
+
+This project demonstrates the application of Exploratory Data Analysis to retail sales data and highlights how data visualisation and statistical exploration can support business decision-making.
+
+ Author
+
+Anusruthi
+
+BCA Student | Aspiring Data Analyst | Technology Enthusiast
 
 ---
 
-📫 Let's Connect
-
-Thank you for visiting my GitHub profile!
-
-I'm always interested in learning, collaborating and exploring new opportunities.
-
-⭐ Learning today, building tomorrow.
+ If you find this project interesting, feel free to explore the notebook and visualisations!
